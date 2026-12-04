@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.command text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+bin/tpws binary
+vendor/** -whitespace

@@ -1,0 +1,7 @@
+# Third-party components
+
+- `vendor/tpws/` and `bin/tpws`: [bol-van/zapret](https://github.com/bol-van/zapret), commit `1e1d1e24c2ad5f9def2825e2eac7a89979a8a023`. Vendored tpws sources are unmodified. Universal macOS binary is built using the included `Makefile` and ad-hoc signed. MIT notice: [vendor/LICENSE-zapret.txt](vendor/LICENSE-zapret.txt). The upstream documents macOS transparent mode in [docs/bsd.md](https://github.com/bol-van/zapret/blob/1e1d1e24c2ad5f9def2825e2eac7a89979a8a023/docs/bsd.md#macos). This tpws line is maintained for bug fixes; it is not the Windows zapret2 engine.
+- `vendor/tpws/epoll-shim/`: bundled upstream copy of [jiixyj/epoll-shim](https://github.com/jiixyj/epoll-shim), MIT, Jan Kokemüller. Notice: [vendor/LICENSE-epoll-shim.txt](vendor/LICENSE-epoll-shim.txt).
+- Initial `lists/` data: [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube), commit `7c8937de28e0cf6534e565f2ee3820450018e7f0`. The initial IP set is taken from `lists/ipset-all.txt.backup` because that revision's active file is a disabled-filter placeholder. MIT, copyright 2016–2026 bol-van and 2024–2026 Flowseal. Subsequent list updates use Flowseal's `main` branch, with IP data from `.service/ipset-service.txt`.
+
+The upstream macOS PF routing pattern is adapted into a dedicated nested Apple anchor. No upstream Windows binaries, drivers, or batch files are included. Third-party notices inside source headers remain applicable, including uthash and kavl.

@@ -1,0 +1,8 @@
+.DS_Store
+*.previous
+.*.new
+vendor/tpws/tpws
+vendor/tpws/tpwsa
+vendor/tpws/tpwsx
+dist/
+__pycache__/
